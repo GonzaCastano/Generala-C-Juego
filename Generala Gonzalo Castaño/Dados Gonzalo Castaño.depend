@@ -1,0 +1,67 @@
+# depslib dependency file v1.0
+1699424461 source:c:\users\gonza\onedrive\escritorio\juego parcial\dados gonzalo castaño\main.cpp
+	<iostream>
+	<cstdlib>
+	"funciones.h"
+	"juegos.h"
+	"rlutil.h"
+
+1699591342 c:\users\gonza\onedrive\escritorio\juego parcial\dados gonzalo castaño\funciones.h
+	<cstdlib>
+	<ctime>
+	"rlutil.h"
+
+1699591175 c:\users\gonza\onedrive\escritorio\juego parcial\dados gonzalo castaño\juegos.h
+	<cstdlib>
+	<ctime>
+	"funciones.h"
+	"juegos.h"
+	"rlutil.h"
+
+1698301665 c:\users\gonza\onedrive\escritorio\juego parcial\dados gonzalo castaño\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1699623016 source:e:\dados gonzalo castaño\main.cpp
+	<iostream>
+	<cstdlib>
+	"funciones.h"
+	"juegos.h"
+	"rlutil.h"
+
+1699624590 e:\dados gonzalo castaño\funciones.h
+	<cstdlib>
+	<ctime>
+	"rlutil.h"
+
+1698301666 e:\dados gonzalo castaño\rlutil.h
+	<iostream>
+	<string>
+	<cstdio>
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<conio.h>
+	<termios.h>
+	<unistd.h>
+	<sys/ioctl.h>
+	<sys/types.h>
+	<sys/time.h>
+
+1699624178 e:\dados gonzalo castaño\juegos.h
+	<cstdlib>
+	<ctime>
+	"funciones.h"
+	"juegos.h"
+	"rlutil.h"
+
